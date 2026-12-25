@@ -1,0 +1,6 @@
+# Private client notes (do not publish)
+FICHA.md
+PROPUESTA-VENTA.md
+*.log
+.DS_Store
+Thumbs.db

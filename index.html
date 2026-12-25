@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cerrabas Cerrajeros — Cerrajería 24H en Basauri desde 1990</title>
+  <meta
+    name="description"
+    content="Cerrabas Cerrajeros en Nagusia 34, Basauri (frente al Ambulatorio). Urgencias 24H / 365 días desde 1990: aperturas sin daño, cerraduras antibumping, puertas acorazadas, cierres metálicos y amaestramientos."
+  />
+  <meta name="theme-color" content="#0c0e11" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#main" class="skip-link">Saltar al contenido principal</a>
+
+  <!-- CABECERA -->
+  <header class="site-header" id="siteHeader">
+    <div class="wrap header-inner">
+      <a href="#inicio" class="brand" data-tab-link="inicio" aria-label="Cerrabas Cerrajeros — Inicio">
+        <img src="assets/logo-cerrabas-recolored.png" alt="Cerrabas Cerrajeros" class="brand-logo-img" />
+      </a>
+
+      <nav class="nav-desktop" role="tablist" aria-label="Navegación principal">
+        <button type="button" role="tab" class="nav-tab is-active" data-tab="inicio" aria-selected="true" aria-controls="panel-inicio">Inicio</button>
+        <button type="button" role="tab" class="nav-tab" data-tab="sobre" aria-selected="false" aria-controls="panel-sobre">Sobre</button>
+        <button type="button" role="tab" class="nav-tab" data-tab="servicios" aria-selected="false" aria-controls="panel-servicios">Servicios</button>
+        <button type="button" role="tab" class="nav-tab" data-tab="productos" aria-selected="false" aria-controls="panel-productos">Productos</button>
+        <button type="button" role="tab" class="nav-tab" data-tab="galeria" aria-selected="false" aria-controls="panel-galeria">Galería</button>
+        <button type="button" role="tab" class="nav-tab" data-tab="contacto" aria-selected="false" aria-controls="panel-contacto">Contacto</button>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+34944492793" class="btn btn-brass btn-sm">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          944 492 793
+        </a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Abrir menú"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MENÚ MÓVIL -->
+  <nav class="mobile-drawer" id="mobileDrawer" aria-label="Menú móvil">
+    <button type="button" class="drawer-tab is-active" data-tab-link="inicio">Inicio</button>
+    <button type="button" class="drawer-tab" data-tab-link="sobre">Sobre</button>
+    <button type="button" class="drawer-tab" data-tab-link="servicios">Servicios</button>
+    <button type="button" class="drawer-tab" data-tab-link="productos">Productos</button>
+    <button type="button" class="drawer-tab" data-tab-link="galeria">Galería</button>
+    <button type="button" class="drawer-tab" data-tab-link="contacto">Contacto</button>
+    <a href="tel:+34944492793" class="btn btn-brass btn-lg" style="margin-top: 1rem;">Llamar 24H · 944 492 793</a>
+  </nav>
+
+  <main id="main">
+    <!-- PESTAÑA 1: INICIO (PORTADA COMPLETA CON INFO REAL DE CERRABAS) -->
+    <div class="tab-panel is-active" id="panel-inicio" role="tabpanel" data-panel="inicio">
+      <section class="hero" id="inicio">
+      <div class="hero-media" aria-hidden="true">
+        <video
+          id="heroVideo"
+          class="hero-video"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="auto"
+          poster="assets/Cerrajero%20trabajando%20en%20puerta%20moderna.png"
+        >
+          <source src="assets/Hombre_abre_puerta_cerrada_d9109d3a_1080p.mp4" type="video/mp4" />
+        </video>
+        <div class="hero-scrim"></div>
+      </div>
+
+      <button
+        type="button"
+        class="hero-video-toggle"
+        id="heroVideoToggle"
+        aria-label="Pausar vídeo de fondo"
+        aria-pressed="false"
+      >
+        Pausar vídeo
+      </button>
+
+      <div class="wrap hero-content">
+        <div class="hero-eyebrow">
+          <span class="live-dot" aria-hidden="true"></span>
+          <span>Nagusia 34 · Basauri</span>
+          <span class="mono-sep">/</span>
+          <span>Urgencias 24H · 365 días</span>
+        </div>
+
+        <h1>
+          Cerrajería de <em>precisión</em><br />
+          en Basauri desde 1990.
+        </h1>
+
+        <p class="hero-lead">
+          Aperturas sin daño, cambio de bombines antibumping, puertas acorazadas,
+          cierres metálicos y amaestramientos. Atención directa sin intermediarios.
+        </p>
+
+        <div class="hero-actions">
+          <a href="tel:+34944492793" class="btn btn-brass btn-lg">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Llamar · 944 492 793
+          </a>
+          <a href="#contacto" class="btn btn-ghost-light btn-lg" data-tab-link="contacto">Pedir presupuesto</a>
+        </div>
+
+        <dl class="hero-facts">
+          <div>
+            <dt>+35 años</dt>
+            <dd>Servicio local en Bizkaia</dd>
+          </div>
+          <div>
+            <dt>24H / 365</dt>
+            <dd>Incluidos festivos y noches</dd>
+          </div>
+          <div>
+            <dt>Sin daño</dt>
+            <dd>Apertura técnica profesional</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+      <!-- BLOQUE 2: 4 PILARES REALES DE LA PORTADA ORIGINAL -->
+      <section class="section section-bone">
+        <div class="wrap">
+          <div class="section-head-split">
+            <div>
+              <span class="kicker">A su servicio desde 1990</span>
+              <h2>Todo lo que necesitas en cerrajería y seguridad en Basauri</h2>
+            </div>
+            <p class="section-intro">
+              Atendemos a particulares, comunidades de vecinos, oficinas y comercios
+              con valoración in-situ y garantía en cada trabajo.
+            </p>
+          </div>
+
+          <div class="home-pillars">
+            <article class="pillar-card">
+              <span class="row-num">01</span>
+              <h3>Servicio 24H / 365 días</h3>
+              <p>Seriedad, rapidez y atención personalizada ante cualquier urgencia, incluidos fines de semana y festivos en Basauri y Bizkaia.</p>
+              <button type="button" class="link-arrow" data-tab-link="sobre">Sobre Cerrabas →</button>
+            </article>
+
+            <article class="pillar-card">
+              <span class="row-num">02</span>
+              <h3>Cerraduras y bombines</h3>
+              <p>Nuestro objetivo es darte el mejor servicio en el menor tiempo posible y con precio ajustado. Instalamos todo tipo de cerraduras, bombines antibumping y cerrojos.</p>
+              <button type="button" class="link-arrow" data-tab-link="servicios">Ver servicios →</button>
+            </article>
+
+            <article class="pillar-card">
+              <span class="row-num">03</span>
+              <h3>Puertas y cierres metálicos</h3>
+              <p>No esperes a que te roben para reforzar tu acceso. Montamos, desmontamos y reparamos cierres metálicos, puertas de garaje, blindadas y acorazadas.</p>
+              <button type="button" class="link-arrow" data-tab-link="productos">Ver productos →</button>
+            </article>
+
+            <article class="pillar-card">
+              <span class="row-num">04</span>
+              <h3>¿Te interesa un presupuesto?</h3>
+              <p>Si necesitas alguno de nuestros servicios o recambios puedes llamarnos al 944 492 793, escribirnos o visitar nuestra tienda en Nagusia 34.</p>
+              <button type="button" class="link-arrow" data-tab-link="contacto">Contactar ahora →</button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- BLOQUE 3: ESPECIALIDADES DESTACADAS CON FOTOGRAFÍA -->
+      <section class="section section-white">
+        <div class="wrap editorial-split">
+          <div class="home-summary">
+            <span class="kicker">Cobertura integral</span>
+            <h2>Aperturas, seguridad y mantenimiento sin intermediarios</h2>
+            <p class="section-intro" style="margin-top: 1rem;">
+              En Cerrabas trabajamos directamente desde nuestra tienda física frente al Ambulatorio
+              de Basauri. Cubrimos desde una urgencia nocturna hasta instalaciones completas para comunidades.
+            </p>
+            <ul class="home-check-grid">
+              <li>Apertura de puertas blindadas, acorazadas y macizas sin daño</li>
+              <li>Apertura de vehículos, cajas fuertes, taquillas y archivadores</li>
+              <li>Cambio de bombines anti-copia, antirrotura y antibumping</li>
+              <li>Amaestramientos para comunidades, oficinas y colegios</li>
+              <li>Cierres metálicos (ciegos y de tijera) y automatismos</li>
+              <li>Puertas de garaje enrollables, abatibles y correderas</li>
+              <li>Duplicado de llaves, llaves especiales y mandos de garaje</li>
+              <li>Aperturas judiciales y valoraciones in-situ sin compromiso</li>
+            </ul>
+            <div class="hero-actions" style="margin: 2rem 0 0;">
+              <button type="button" class="btn btn-dark btn-lg" data-tab-link="servicios">Explorar todos los servicios</button>
+              <button type="button" class="btn btn-outline-dark btn-lg" data-tab-link="galeria">Ver trabajos</button>
+            </div>
+          </div>
+
+          <div class="editorial-photos">
+            <div class="photo-frame">
+              <img
+                src="assets/door-armored.jpg"
+                alt="Puerta acorazada de madera de roble y acero negro mate instalada"
+                loading="lazy"
+              />
+            </div>
+            <div class="photo-frame">
+              <img
+                src="assets/keys-brass.jpg"
+                alt="Bombín europeo de latón y llaves de seguridad multipunto"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BLOQUE 4: LLAMADA RÁPIDA Y TIENDA FÍSICA -->
+      <section class="section section-dark home-cta-band">
+        <div class="wrap home-cta-inner">
+          <div>
+            <span class="kicker kicker-brass">Tienda física en Basauri</span>
+            <h2>Nagusia 34 — Frente al Ambulatorio</h2>
+            <p class="home-cta-sub">Teléfono directo 24H/365 días · cerrajeria@cerrabas.com</p>
+          </div>
+          <div class="hero-actions" style="margin: 0;">
+            <a href="tel:+34944492793" class="btn btn-brass btn-lg">Llamar · 944 492 793</a>
+            <button type="button" class="btn btn-ghost-light btn-lg" data-tab-link="contacto">Ver mapa y formulario</button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- SERVICIOS -->
+    <section class="section section-bone tab-panel" id="panel-servicios" role="tabpanel" data-panel="servicios">
+      <div class="wrap">
+        <div class="section-head-split">
+          <div>
+            <span class="kicker">Servicios</span>
+            <h2>Soluciones directas para vivienda, comunidad y comercio</h2>
+          </div>
+          <p class="section-intro">
+            Valoramos cada trabajo in-situ con presupuesto claro antes de empezar y
+            garantía en materiales e instalación.
+          </p>
+        </div>
+
+        <div class="editorial-split">
+          <div class="service-list">
+            <article class="service-row">
+              <span class="row-num">01</span>
+              <div>
+                <h3>Aperturas de urgencia sin daño</h3>
+                <p>Puertas blindadas, acorazadas, macizas, vehículos y cajas fuertes con técnicas no destructivas y herramientas especializadas.</p>
+              </div>
+              <span class="row-tag">24H</span>
+            </article>
+
+            <article class="service-row">
+              <span class="row-num">02</span>
+              <div>
+                <h3>Cerraduras, bombines y cerrojos</h3>
+                <p>Instalación y sustitución de todas las marcas, bombines antibumping y anti-copia, y cambio de llaves por pérdida o robo.</p>
+              </div>
+              <span class="row-tag">Hogar</span>
+            </article>
+
+            <article class="service-row">
+              <span class="row-num">03</span>
+              <div>
+                <h3>Puertas blindadas y acorazadas</h3>
+                <p>Venta e instalación de puertas de alta seguridad en acero galvanizado con acabados en madera, aluminio o PVC.</p>
+              </div>
+              <span class="row-tag">Seguridad</span>
+            </article>
+
+            <article class="service-row">
+              <span class="row-num">04</span>
+              <div>
+                <h3>Amaestramientos y comunidades</h3>
+                <p>Sistemas de llave maestra para comunidades de vecinos, oficinas y colegios, muelles hidráulicos y control de accesos.</p>
+              </div>
+              <span class="row-tag">Fincas</span>
+            </article>
+
+            <article class="service-row">
+              <span class="row-num">05</span>
+              <div>
+                <h3>Cierres metálicos y puertas de garaje</h3>
+                <p>Montaje, reparación y motorización de cierres ciegos, de tijera, persianas comerciales y puertas enrollables, abatibles o correderas.</p>
+              </div>
+              <span class="row-tag">Comercio</span>
+            </article>
+
+            <article class="service-row">
+              <span class="row-num">06</span>
+              <div>
+                <h3>Cajas fuertes y aperturas judiciales</h3>
+                <p>Venta, instalación y apertura de cajas mecánicas y electrónicas. Servicio técnico coordinado para aperturas judiciales.</p>
+              </div>
+              <span class="row-tag">Técnico</span>
+            </article>
+          </div>
+
+          <div class="editorial-photos">
+            <div class="photo-frame">
+              <img
+                src="assets/door-armored.jpg"
+                alt="Puerta acorazada de madera de roble y acero negro mate en un rellano residencial"
+                loading="lazy"
+              />
+            </div>
+            <div class="photo-frame">
+              <img
+                src="assets/shutter-commercial.jpg"
+                alt="Cierre metálico antracita moderno en escaparate comercial al atardecer"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCTOS -->
+    <section class="section section-white tab-panel" id="panel-productos" role="tabpanel" data-panel="productos">
+      <div class="wrap">
+        <div class="section-head-split">
+          <div>
+            <span class="kicker">Catálogo en tienda</span>
+            <h2>Recambios, llaves y seguridad disponibles en Nagusia 34</h2>
+          </div>
+          <div class="filter-bar" role="group" aria-label="Filtrar productos">
+            <button type="button" class="filter-pill is-active" data-filter="todos">Todos</button>
+            <button type="button" class="filter-pill" data-filter="llaves">Llaves y mandos</button>
+            <button type="button" class="filter-pill" data-filter="seguridad">Seguridad</button>
+            <button type="button" class="filter-pill" data-filter="comunidad">Comunidades</button>
+          </div>
+        </div>
+
+        <div class="products-layout">
+          <div class="products-media">
+            <div class="photo-frame photo-tall">
+              <img
+                src="assets/keys-brass.jpg"
+                alt="Bombín europeo de latón macizo junto a llaves de seguridad multipunto sobre pizarra oscura"
+                loading="lazy"
+              />
+            </div>
+          </div>
+
+          <div class="products-grid" id="productsGrid">
+            <article class="product-item" data-category="llaves">
+              <h3>Duplicado de llaves y especiales</h3>
+              <p>Copias de precisión para llaves planas, multipunto, tubulares y perfiles especiales.</p>
+            </article>
+
+            <article class="product-item" data-category="seguridad">
+              <h3>Bombines anti-copia y antibumping</h3>
+              <p>Cilindros de alta seguridad antirrotura para viviendas, trasteros y oficinas.</p>
+            </article>
+
+            <article class="product-item" data-category="seguridad">
+              <h3>Cerrojos de seguridad</h3>
+              <p>Refuerzo adicional para puertas de entrada frente a apalancamiento o intrusión.</p>
+            </article>
+
+            <article class="product-item" data-category="seguridad">
+              <h3>Cajas fuertes</h3>
+              <p>Modelos mecánicos y electrónicos, empotrados o de sobreponer para hogar y empresa.</p>
+            </article>
+
+            <article class="product-item" data-category="seguridad">
+              <h3>Mirillas digitales</h3>
+              <p>Visión clara desde el interior de la vivienda para mayor control y comodidad.</p>
+            </article>
+
+            <article class="product-item" data-category="llaves">
+              <h3>Mandos a distancia para garaje</h3>
+              <p>Duplicado, codificación y sustitución de mandos para puertas automáticas.</p>
+            </article>
+
+            <article class="product-item" data-category="comunidad">
+              <h3>Manillas y muelles hidráulicos</h3>
+              <p>Cierrapuertas y herrajes reforzados preparados para portales de alto tránsito.</p>
+            </article>
+
+            <article class="product-item" data-category="comunidad">
+              <h3>Buzones y placas de señalización</h3>
+              <p>Agrupaciones de buzones para comunidades y placas grabadas a medida.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NOSOTROS / OFICIO -->
+    <section class="section section-dark tab-panel" id="panel-sobre" role="tabpanel" data-panel="sobre">
+      <div class="wrap oficio-grid">
+        <div class="photo-frame">
+          <img
+            src="assets/workshop-counter.jpg"
+            alt="Interior de taller de cerrajería con mostrador de madera, máquina duplicadora y llaves de latón ordenadas"
+            loading="lazy"
+          />
+        </div>
+
+        <div class="oficio-copy">
+          <span class="kicker kicker-brass">Sobre Cerrabas</span>
+          <h2>Un taller de toda la vida frente al Ambulatorio de Basauri</h2>
+          <p>
+            Desde 1990 atendemos a vecinos, administradores de fincas y comercios de Basauri
+            y alrededores. Sin centralitas ni subcontratas: hablas directamente con los
+            cerrajeros que acuden a tu puerta.
+          </p>
+          <p>
+            Cubrimos urgencias los 365 días del año y trabajamos con primeras marcas para
+            que cada cierre, bombín o puerta quede resuelto a la primera.
+          </p>
+
+          <dl class="oficio-stats">
+            <div>
+              <dt>1990</dt>
+              <dd>Año de apertura</dd>
+            </div>
+            <div>
+              <dt>24H</dt>
+              <dd>Urgencias todo el año</dd>
+            </div>
+            <div>
+              <dt>48970</dt>
+              <dd>Nagusia 34, Basauri</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERÍA DE TRABAJOS -->
+    <section class="section section-bone tab-panel" id="panel-galeria" role="tabpanel" data-panel="galeria">
+      <div class="wrap">
+        <div class="section-head-split">
+          <div>
+            <span class="kicker">Trabajos</span>
+            <h2>Instalaciones, puertas y cierres a medida</h2>
+          </div>
+          <a href="#contacto" class="link-arrow" data-tab-link="contacto">Solicitar valoración in-situ →</a>
+        </div>
+
+        <div class="gallery-grid">
+          <div class="photo-frame">
+            <img
+              src="assets/door-armored.jpg"
+              alt="Puerta blindada y acorazada de roble con herrajes en negro mate"
+              loading="lazy"
+            />
+          </div>
+          <div class="photo-frame">
+            <img
+              src="assets/keys-brass.jpg"
+              alt="Bombín antibumping de latón y llaves multipunto de seguridad"
+              loading="lazy"
+            />
+          </div>
+          <div class="photo-frame">
+            <img
+              src="assets/shutter-commercial.jpg"
+              alt="Cierre metálico motorizado en local comercial"
+              loading="lazy"
+            />
+          </div>
+          <div class="photo-frame">
+            <img
+              src="assets/workshop-counter.jpg"
+              alt="Mostrador de duplicado de llaves y recambios de cerrajería"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="section section-white tab-panel" id="panel-contacto" role="tabpanel" data-panel="contacto">
+      <div class="wrap contact-grid">
+        <div class="contact-details">
+          <span class="kicker">Contacto</span>
+          <h2>Llámanos para urgencias o pide tu presupuesto</h2>
+          <p class="section-intro">
+            Para aperturas inmediatas en Basauri y Bizkaia te recomendamos llamar
+            directamente al teléfono 24 horas.
+          </p>
+
+          <div class="contact-list">
+            <div class="contact-item">
+              <span class="contact-label">Teléfono 24H</span>
+              <a href="tel:+34944492793" class="contact-phone">944 492 793</a>
+            </div>
+            <div class="contact-item">
+              <span class="contact-label">Correo electrónico</span>
+              <a href="mailto:cerrajeria@cerrabas.com" class="contact-value">cerrajeria@cerrabas.com</a>
+            </div>
+            <div class="contact-item">
+              <span class="contact-label">Dirección</span>
+              <span class="contact-value">Nagusia 34 (Frente al Ambulatorio), 48970 Basauri, Bizkaia</span>
+            </div>
+          </div>
+
+          <div class="map-wrap">
+            <iframe
+              title="Ubicación de Cerrabas Cerrajeros en Nagusia 34, Basauri"
+              src="https://www.google.com/maps?q=Nagusia+34,+48970+Basauri,+Bizkaia&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+        </div>
+
+        <div class="form-panel">
+          <h3>Enviar consulta o presupuesto</h3>
+          <form id="contactForm" novalidate>
+            <div class="field">
+              <label for="nombre">Nombre</label>
+              <input id="nombre" name="nombre" type="text" autocomplete="name" placeholder="Tu nombre" required />
+              <span class="field-error" id="err-nombre" aria-live="polite"></span>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="telefono">Teléfono</label>
+                <input id="telefono" name="telefono" type="tel" autocomplete="tel" placeholder="944 000 000" required />
+                <span class="field-error" id="err-telefono" aria-live="polite"></span>
+              </div>
+              <div class="field">
+                <label for="email">Correo (opcional)</label>
+                <input id="email" name="email" type="email" autocomplete="email" placeholder="nombre@dominio.es" />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="servicio">Servicio</label>
+              <select id="servicio" name="servicio">
+                <option value="Urgencia / Apertura">Urgencia / Apertura de puerta</option>
+                <option value="Cerradura o bombín">Cambio de cerradura o bombín</option>
+                <option value="Puerta blindada o acorazada">Puerta blindada o acorazada</option>
+                <option value="Cierre metálico o garaje">Cierre metálico o puerta de garaje</option>
+                <option value="Comunidad o amaestramiento">Comunidad o amaestramiento</option>
+                <option value="Consulta de producto">Consulta de producto en tienda</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="mensaje">Mensaje</label>
+              <textarea id="mensaje" name="mensaje" rows="4" placeholder="Cuéntanos qué necesitas y en qué zona estás." required></textarea>
+              <span class="field-error" id="err-mensaje" aria-live="polite"></span>
+            </div>
+
+            <label class="consent-row">
+              <input id="privacidad" type="checkbox" required />
+              <span>Acepto la <button type="button" class="inline-btn" data-legal="privacidad">Política de privacidad</button>.</span>
+            </label>
+            <span class="field-error" id="err-privacidad" aria-live="polite"></span>
+
+            <button type="submit" class="btn btn-dark btn-lg btn-block">Preparar solicitud</button>
+            <div class="form-status" id="formStatus" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="wrap footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo-box">
+          <img src="assets/logo-cerrabas-recolored.png" alt="Cerrabas Cerrajeros" class="footer-logo-img" />
+        </div>
+        <p>A su servicio desde 1990 en Basauri. Aperturas sin daño, cerraduras, puertas de alta seguridad, cierres metálicos y amaestramientos.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Secciones</h4>
+        <a href="#inicio" data-tab-link="inicio">Inicio</a>
+        <a href="#sobre" data-tab-link="sobre">Sobre</a>
+        <a href="#servicios" data-tab-link="servicios">Servicios</a>
+        <a href="#productos" data-tab-link="productos">Productos</a>
+        <a href="#galeria" data-tab-link="galeria">Galería</a>
+        <a href="#contacto" data-tab-link="contacto">Contacto</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <a href="tel:+34944492793">944 492 793 (24H)</a>
+        <a href="mailto:cerrajeria@cerrabas.com">cerrajeria@cerrabas.com</a>
+        <span>Nagusia 34, Basauri</span>
+      </div>
+    </div>
+
+    <div class="wrap footer-bottom">
+      <span>© <span id="currentYear">2026</span> Cerrabas Cerrajeros · Basauri</span>
+      <div class="footer-legal">
+        <button type="button" data-legal="aviso">Aviso legal</button>
+        <button type="button" data-legal="privacidad">Privacidad</button>
+        <button type="button" data-legal="cookies">Cookies</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BARRA FIJA MÓVIL -->
+  <div class="mobile-bar" role="region" aria-label="Acciones rápidas">
+    <a href="tel:+34944492793" class="mobile-bar-call">Llamar 24H</a>
+    <a href="#contacto" class="mobile-bar-quote" data-tab-link="contacto">Presupuesto</a>
+  </div>
+
+  <!-- MODAL LEGAL -->
+  <div class="modal-backdrop" id="legalModal" hidden aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="legalModalTitle">
+      <div class="modal-head">
+        <h3 id="legalModalTitle">Aviso legal</h3>
+        <button type="button" class="modal-close" id="legalModalClose" aria-label="Cerrar">×</button>
+      </div>
+      <div class="modal-body" id="legalModalBody"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
